@@ -1,0 +1,24 @@
+{% extends "albums/base.html" %}
+
+{% block content %}
+
+    <h2>Listado de Álbumes</h2> 
+    <p><a href="{% url 'crear_album' %}"> Agregar Nuevo Álbum</a></p>
+    
+    {% if object_list %}
+        <ul>
+        {% for album in object_list %}
+            <li>
+                </li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>¡No hay álbumes en la biblioteca! Agrega uno para empezar.</p>
+    {% endif %}
+
+{% endblock content %}
+
+
+
+
+    

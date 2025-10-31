@@ -1,0 +1,30 @@
+{% extends "albums/base.html" %}
+
+{% block title %}
+    {% if object %}
+        Editar Álbum: {{ object.titulo }}
+    {% else %}
+        Agregar Nuevo Álbum
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+    
+    <h2>
+        {% if object %}
+            Editar Álbum
+        {% else %}
+            Agregar un Nuevo Álbum
+        {% endif %}
+    </h2>
+
+    <form method="post">
+        {% csrf_token %}
+        
+        {{ form.as_p }}
+        
+        <button type="submit">Guardar Álbum</button>
+        <p><a href="{% url 'lista_albumes' %}">Volver a la Lista</a></p>
+    </form>
+
+{% endblock content %}

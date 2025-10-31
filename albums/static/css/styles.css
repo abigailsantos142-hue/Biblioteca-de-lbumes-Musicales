@@ -1,0 +1,124 @@
+/* Estilos Generales para todo el Cuerpo */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa; /* Fondo gris muy claro */
+    color: #343a40; /* Texto principal oscuro */
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos de la Cabecera (Header) */
+header {
+    background-color: #343a40; /* Gris oscuro para la barra */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+/* Contenedor Principal del Contenido */
+.content {
+    max-width: 800px; /* Ancho máximo para el contenido central */
+    margin: 40px auto; /* Centrar el contenido y darle margen */
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #007bff; /* Azul vibrante para los subtítulos */
+    border-bottom: 2px solid #dee2e6;
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+/* Estilos de Enlaces (Links) */
+a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* Lista de Álbumes (Página lista.html) */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #e9ecef; /* Fondo claro para cada elemento de la lista */
+    border: 1px solid #dee2e6;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between; /* Distribuir el contenido y los botones */
+    align-items: center;
+}
+
+/* Estilos del Formulario (Página formulario.html) */
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: left;
+}
+
+form input[type="text"], 
+form input[type="number"], 
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box; /* Incluir padding en el ancho */
+}
+
+/* Estilos de Botones */
+button[type="submit"] {
+    background-color: #28a745; /* Verde para guardar */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #1e7e34;
+}
+
+/* Estilo para el botón de ELIMINAR (rojo) */
+button[type="submit"].delete-btn {
+    background-color: #dc3545; /* Rojo para eliminar */
+}
+
+button[type="submit"].delete-btn:hover {
+    background-color: #c82333;
+}
+
+/* Pie de Página (Footer) */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+    border-top: 1px solid #dee2e6;
+    font-size: 0.9em;
+    color: #6c757d;
+}
